@@ -1,0 +1,448 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#eefcfb">
+<title>乙状结肠癌术后病理与辅助化疗解读报告｜手机端</title>
+<meta name="author" content="Adam">
+<meta name="description" content="乙状结肠癌术后病理与辅助化疗解读报告，手机端易读版。">
+<style>
+:root{
+  --bg:#f6fafb;
+  --paper:#ffffff;
+  --ink:#172033;
+  --muted:#667085;
+  --soft:#eef6f7;
+  --line:#dbe7eb;
+  --brand:#0f9f9c;
+  --brand-deep:#0f766e;
+  --blue:#2563eb;
+  --blue-soft:#eff6ff;
+  --green:#16a34a;
+  --green-soft:#ecfdf3;
+  --amber:#d97706;
+  --amber-soft:#fff7ed;
+  --red:#e11d48;
+  --red-soft:#fff1f2;
+  --cyan-soft:#ecfeff;
+  --shadow:0 14px 40px rgba(15,23,42,.08);
+  --radius:22px;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth;background:var(--bg);font-size:17px}
+body{
+  margin:0;
+  color:var(--ink);
+  background:
+    radial-gradient(circle at 12% -8%, rgba(15,159,156,.16), transparent 32rem),
+    radial-gradient(circle at 95% 0%, rgba(37,99,235,.10), transparent 26rem),
+    linear-gradient(180deg,#fbfefe 0%, var(--bg) 36%, #f8fafc 100%);
+  font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Noto Sans CJK SC","Source Han Sans SC","Microsoft YaHei UI","Microsoft YaHei",Arial,sans-serif;
+  font-size:1rem;
+  line-height:1.82;
+  letter-spacing:.01em;
+  text-rendering:optimizeLegibility;
+  -webkit-font-smoothing:antialiased;
+}
+body::before{
+  content:"";
+  position:fixed; inset:0 0 auto 0; height:4px; z-index:99;
+  background:linear-gradient(90deg,#0f9f9c,#2563eb,#a855f7);
+}
+a{color:var(--blue);text-decoration:none;word-break:break-word}
+a:hover{text-decoration:underline}
+h1,h2,h3,h4{margin:0;color:#101828;line-height:1.28;font-weight:820;letter-spacing:-.02em}
+h1{font-size:clamp(2rem,7.5vw,3.8rem);line-height:1.08;margin:0 0 .75rem}
+h2{font-size:clamp(1.42rem,5.1vw,2rem);margin:2.2rem 0 1rem;display:flex;gap:.65rem;align-items:center}
+h2::before{content:"";width:.45rem;height:1.45rem;border-radius:999px;background:linear-gradient(180deg,var(--brand),#60a5fa);flex:none}
+h3{font-size:clamp(1.12rem,4vw,1.35rem);margin:.15rem 0 .62rem}
+h4{font-size:1rem;margin:.7rem 0 .35rem;color:#344054}
+p{margin:.35rem 0 .85rem}
+strong{font-weight:820;color:#0f172a}
+ul,ol{margin:.45rem 0 .85rem;padding-left:1.35rem}
+li{margin:.28rem 0;padding-left:.05rem}
+section{
+  width:min(100%, 860px);
+  margin:0 auto;
+  padding:0 max(1rem, env(safe-area-inset-left)) 0 max(1rem, env(safe-area-inset-right));
+}
+section + section{margin-top:.2rem}
+.cover{padding-top:1.15rem;padding-bottom:.4rem;min-height:auto;display:block}
+.cover-card{
+  position:relative;overflow:hidden;
+  padding:1.25rem 1.05rem 1.15rem;
+  border-radius:30px;
+  background:
+    radial-gradient(circle at top right, rgba(15,159,156,.22), transparent 13rem),
+    linear-gradient(135deg, rgba(255,255,255,.96), rgba(239,246,255,.92) 52%, rgba(236,254,255,.94));
+  border:1px solid rgba(219,234,254,.95);
+  box-shadow:var(--shadow);
+  backdrop-filter:blur(14px);
+}
+.cover-card::after{
+  content:"";position:absolute;right:-3.5rem;top:-3.5rem;width:9rem;height:9rem;border-radius:50%;
+  background:rgba(15,159,156,.12);filter:blur(1px)
+}
+.kicker{font-size:.78rem;color:var(--brand-deep);font-weight:850;letter-spacing:.14em;text-transform:uppercase;margin-bottom:.85rem}
+.subtitle{font-size:1.03rem;color:#475467;line-height:1.75;margin-top:.15rem;max-width:100%}
+.meta-row{display:flex;gap:.5rem;flex-wrap:wrap;margin:1rem 0 .15rem}
+.pill{display:inline-flex;align-items:center;padding:.35rem .6rem;border-radius:999px;background:rgba(255,255,255,.76);border:1px solid #dbeafe;color:var(--brand-deep);font-size:.78rem;font-weight:780;line-height:1.25}
+.notice{margin-top:1rem;padding:.85rem .9rem;border-radius:18px;background:var(--amber-soft);border:1px solid #fed7aa;color:#7c2d12;font-size:.95rem;line-height:1.72}
+.notice strong{color:#7c2d12}
+.cover-grid{display:grid;grid-template-columns:1fr;gap:.7rem;margin-top:1rem}
+.cover-metric{padding:.9rem;background:rgba(255,255,255,.82);border:1px solid #dbeafe;border-radius:18px;box-shadow:0 5px 16px rgba(15,23,42,.04)}
+.cover-metric .label{color:var(--muted);font-size:.78rem;margin-bottom:.25rem}
+.cover-metric .value{color:#101828;font-size:1.05rem;font-weight:850;line-height:1.32}
+.footer-note{padding:.9rem .15rem .2rem;color:var(--muted);font-size:.82rem;line-height:1.65}
+.card{
+  background:rgba(255,255,255,.94);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  padding:1rem;
+  margin:.8rem 0;
+  box-shadow:0 9px 26px rgba(15,23,42,.055);
+  overflow:hidden;
+}
+.card.blue{background:linear-gradient(135deg,var(--blue-soft),#fff 72%);border-color:#bfdbfe}
+.card.green{background:linear-gradient(135deg,var(--green-soft),#fff 72%);border-color:#bbf7d0}
+.card.amber{background:linear-gradient(135deg,var(--amber-soft),#fff 72%);border-color:#fed7aa}
+.card.red{background:linear-gradient(135deg,var(--red-soft),#fff 72%);border-color:#fecdd3}
+.card.cyan{background:linear-gradient(135deg,var(--cyan-soft),#fff 72%);border-color:#a5f3fc}
+.keyline{height:1px;background:linear-gradient(90deg,#cbd5e1,transparent);margin:1rem 0}
+.grid-2,.grid-3{display:grid;grid-template-columns:1fr;gap:.75rem}
+.fact-table{width:100%;display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;border-collapse:separate;border-spacing:0;margin:.7rem 0 1rem;border:1px solid var(--line);border-radius:18px;background:white;box-shadow:0 6px 22px rgba(15,23,42,.04)}
+.fact-table tbody{display:table;width:100%;min-width:640px;border-collapse:collapse}
+.fact-table th{background:#f1f7f9;color:#344054;font-size:.82rem;text-align:left;padding:.75rem .78rem;border-bottom:1px solid var(--line);line-height:1.48;white-space:nowrap}
+.fact-table td{padding:.78rem;border-bottom:1px solid var(--line);vertical-align:top;font-size:.92rem;line-height:1.72}
+.fact-table tr:last-child td{border-bottom:none}
+.compact-table td,.compact-table th{padding:.68rem .72rem}
+.tag{display:inline-flex;align-items:center;padding:.18rem .5rem;border-radius:999px;background:#e0f2fe;color:#075985;font-size:.72rem;font-weight:820;white-space:nowrap}
+.tag.green{background:#dcfce7;color:#166534}.tag.amber{background:#fef3c7;color:#92400e}.tag.red{background:#ffe4e6;color:#9f1239}
+.badge-title{display:flex;align-items:center;gap:.55rem;margin-bottom:.35rem}
+.dot{width:.65rem;height:.65rem;border-radius:50%;background:var(--brand);display:inline-block;flex:none}.dot.green{background:#22c55e}.dot.red{background:#fb7185}.dot.amber{background:#f59e0b}
+.timeline{display:grid;grid-template-columns:1fr;gap:.65rem;margin:.75rem 0}
+.t-step{border-radius:18px;border:1px solid #bae6fd;background:#f0f9ff;padding:.85rem;min-height:auto}
+.t-step .num{font-size:.78rem;color:#0369a1;font-weight:850;text-transform:uppercase;letter-spacing:.04em}
+.t-step .main{font-size:1.05rem;font-weight:850;color:#101828;margin:.15rem 0}
+.t-step .sub{font-size:.86rem;color:var(--muted);line-height:1.58}
+.checklist li{margin:.38rem 0}.num-list{counter-reset:item;list-style:none;padding-left:0}.num-list li{counter-increment:item;display:flex;gap:.65rem;margin:.75rem 0;align-items:flex-start}.num-list li::before{content:counter(item);flex:0 0 1.7rem;height:1.7rem;border-radius:.7rem;background:linear-gradient(135deg,var(--brand),#60a5fa);color:white;font-size:.86rem;font-weight:850;line-height:1.7rem;text-align:center;margin-top:.1rem;box-shadow:0 6px 14px rgba(15,159,156,.18)}
+.callout{border-left:.28rem solid var(--brand);padding:.8rem .9rem;background:#f8fafc;border-radius:0 17px 17px 0;margin:.85rem 0;box-shadow:0 4px 16px rgba(15,23,42,.035)}
+.callout.warn{border-left-color:#f59e0b;background:#fffbeb}.callout.danger{border-left-color:#fb7185;background:#fff1f2}
+.small{font-size:.84rem;color:var(--muted);line-height:1.65}.tiny{font-size:.72rem;color:var(--muted)}
+.source-list{font-size:.86rem;color:#344054;line-height:1.72}.source-list li{margin:.3rem 0;word-break:break-word}.source-list a{word-break:break-word}
+hr{border:none;border-top:1px solid var(--line);margin:1rem 0}.two-col{columns:1}.page-break{break-before:auto;page-break-before:auto}.keep{break-inside:avoid}
+/* 手机端目录 */
+.mobile-toc{
+  width:min(100%,860px);margin:.7rem auto 0;padding:0 max(1rem,env(safe-area-inset-left)) 0 max(1rem,env(safe-area-inset-right));
+}
+.mobile-toc-inner{display:flex;gap:.5rem;overflow-x:auto;-webkit-overflow-scrolling:touch;padding:.35rem .15rem .55rem;scrollbar-width:none}.mobile-toc-inner::-webkit-scrollbar{display:none}
+.mobile-toc a{flex:0 0 auto;padding:.48rem .72rem;border-radius:999px;background:rgba(255,255,255,.9);border:1px solid var(--line);box-shadow:0 4px 14px rgba(15,23,42,.045);font-size:.83rem;color:#344054;font-weight:760;white-space:nowrap;text-decoration:none}
+.mobile-toc a:first-child{color:#fff;background:linear-gradient(135deg,var(--brand),#60a5fa);border-color:transparent}
+.top-btn{position:fixed;right:1rem;bottom:1rem;padding:.55rem .72rem;border-radius:999px;background:#101828;color:white;font-size:.82rem;font-weight:800;text-decoration:none;box-shadow:0 12px 30px rgba(15,23,42,.22);opacity:.86;z-index:20}.top-btn:hover{text-decoration:none;opacity:1}
+@media (min-width:720px){
+  html{font-size:18px} section{padding-left:1.35rem;padding-right:1.35rem}.cover{padding-top:1.6rem}.cover-card{padding:2rem}.cover-grid{grid-template-columns:repeat(3,1fr)}.grid-2{grid-template-columns:1fr 1fr}.grid-3{grid-template-columns:repeat(3,1fr)}.timeline{grid-template-columns:repeat(4,1fr)}.two-col{columns:2;column-gap:2rem}.card{padding:1.1rem 1.15rem}.fact-table tbody{min-width:0}.source-list{font-size:.82rem}
+}
+@media print{
+  body{background:white}.top-btn,.mobile-toc{display:none}.card,.cover-card{box-shadow:none}section{max-width:900px}.fact-table{overflow:visible;display:table}.fact-table tbody{min-width:0}.page-break{break-before:page;page-break-before:always}
+}
+</style>
+</head>
+<body id="top">
+<section class="cover">
+  <div class="cover-card">
+    <div class="kicker">Family medical briefing · 2026-07-07</div>
+    <h1>乙状结肠癌术后病理<br>与辅助化疗解读报告</h1>
+    <p class="subtitle">基于已上传报告原文、公开权威资料和临床常规，对患者当前分期、4次化疗含义、随访与家属沟通问题进行脱敏整理。</p>
+    <div class="meta-row">
+      <span class="pill">患者隐私已脱敏</span>
+      <span class="pill">结直肠癌方向</span>
+      <span class="pill">家属沟通版</span>
+      <span class="pill">不替代主管医生决定</span>
+    </div>
+    <div class="cover-grid">
+      <div class="cover-metric"><div class="label">核心病理</div><div class="value">乙状结肠中分化腺癌</div></div>
+      <div class="cover-metric"><div class="label">病理分期</div><div class="value">pT1N1bMx</div></div>
+      <div class="cover-metric"><div class="label">关键治疗逻辑</div><div class="value">III期辅助化疗思路</div></div>
+    </div>
+    <div class="notice"><strong>阅读边界：</strong>本报告用于帮助家属理解病情和准备门诊沟通；最终诊断、综合分期、用药剂量、疗程调整和复查计划，仍以主管医生和MDT意见为准。</div>
+  </div>
+  <div class="footer-note">说明：报告原件中的姓名、编号、病理号、医生电话等隐私信息不在本文展示。本文不作寿命预测，也不把“可能”“考虑”“未见明确”写成“已经确诊”。</div>
+</section>
+
+<nav class="mobile-toc" aria-label="章节目录"><div class="mobile-toc-inner">
+  <a href="#top">概览</a><a href="#s0">结论</a><a href="#s1">分期</a><a href="#s2">有利与风险</a><a href="#s3">四次化疗</a><a href="#s4">分子指标</a><a href="#s5">随访</a><a href="#s6">副作用</a><a href="#s7">问题清单</a><a href="#s8">5件事</a>
+</div></nav>
+
+<section class="page-break">
+  <h2 id="s0">0. 报告核对与一句话结论</h2>
+  <div class="card blue">
+    <h3>一句话结论</h3>
+    <p><strong>目前最符合的判断是：</strong>患者为乙状结肠中分化腺癌术后，病理显示肿瘤侵犯浅至黏膜下层，但已有3枚区域淋巴结转移，病理分期写为 <strong>pT1N1bMx</strong>。如果主管医生结合术前CT、术中所见和术后情况判断无远处转移，临床上通常按 <strong>低危III期，接近IIIA期</strong> 的结肠癌术后辅助治疗思路处理。</p>
+    <p><strong>“四次化疗”如果指CapeOX/CAPOX/XELOX 4周期，每3周1周期，约等于3个月，和T1-3N1低危III期结肠癌辅助化疗常规是匹配的。</strong> 如果不是这个方案，尤其如果是FOLFOX，就需要重新问清楚周期数和疗程。</p>
+  </div>
+  <table class="fact-table compact-table">
+    <tr><th style="width:24%">核对项目</th><th>本轮能核对到的内容</th><th style="width:24%">注意点</th></tr>
+    <tr><td>术后病理</td><td>乙状结肠肠腺癌，中分化；侵犯至黏膜下层；低级别肿瘤出芽；未见明确脉管内癌栓和神经束侵犯；肠周淋巴结3/16转移；吻合口近端、远端未见癌；pT1N1bMx；MMR四项蛋白全阳性，Ki67约90%，BRAF阴性，HER2 0。</td><td><span class="tag green">关键依据</span></td></tr>
+    <tr><td>术前CT</td><td>肝S5/6约17mm结节倾向血管瘤；肝囊肿、胆囊小结石；马蹄肾与双肾囊肿；子宫肌瘤可能；肺小结节倾向增殖灶/钙化灶；未直接报告明确远处转移。</td><td>“未见明确”不等于“绝对没有”，需随访对照。</td></tr>
+    <tr><td>心肺肝肾凝血基础</td><td>血常规、肝肾功能、电解质、凝血、心肌标志物、心脏彩超、心电图整体支持可进一步评估接受辅助治疗。</td><td>化疗前仍要每周期复查。</td></tr>
+    <tr><td>肠镜与术前活检</td><td>本轮文件解析未直接读到原文；以下按你提供的摘要使用：距肛门约25cm乙状结肠肿物，活检中分化腺癌。</td><td>如原文与摘要不一致，以原文为准。</td></tr>
+  </table>
+  <div class="callout warn"><strong>可能让家属困惑的一点：</strong>肠镜估计肿物约3cm×4cm，而术后病理大体写1.5cm×1cm×0.6cm。内镜视觉估计、取材/切除后收缩、病理取样口径不同，都可能造成差异。TNM分期主要以术后病理的浸润深度和淋巴结情况为核心。</div>
+</section>
+
+<section>
+  <h2 id="s1">1. 目前诊断和分期怎么理解</h2>
+  <div class="grid-2">
+    <div class="card green">
+      <div class="badge-title"><span class="dot green"></span><h3>已知事实</h3></div>
+      <ul>
+        <li>病理诊断为乙状结肠肠腺癌，中分化。</li>
+        <li>肿瘤侵犯至黏膜下层。</li>
+        <li>肠周淋巴结3/16枚见转移癌。</li>
+        <li>吻合口近端、远端组织未见癌。</li>
+        <li>病理报告写：pT1N1bMx。</li>
+      </ul>
+    </div>
+    <div class="card amber">
+      <div class="badge-title"><span class="dot amber"></span><h3>仍需医生确认</h3></div>
+      <ul>
+        <li>综合M分期是否最终按cM0处理。</li>
+        <li>是否可明确为R0切除。</li>
+        <li>术前CT中的肝结节、肺小结节是否需要MRI或强化随访。</li>
+        <li>“四次化疗”具体方案名、周期和起止时间。</li>
+      </ul>
+    </div>
+  </div>
+
+  <table class="fact-table">
+    <tr><th style="width:18%">分期符号</th><th>普通话解释</th><th>本例含义</th></tr>
+    <tr><td><strong>pT1</strong></td><td>病理看到肿瘤侵犯到黏膜下层，还没有侵犯固有肌层。</td><td>原发灶局部侵犯浅，是有利因素。</td></tr>
+    <tr><td><strong>N1b</strong></td><td>2-3枚区域淋巴结转移。</td><td>本例3/16枚阳性，属于N1b。</td></tr>
+    <tr><td><strong>Mx</strong></td><td>病理标本本身不能评估远处转移。</td><td>不能由病理报告直接写成M0；要结合CT、术中所见和医生综合判断。</td></tr>
+  </table>
+
+  <div class="card cyan">
+    <h3>是否是“晚期IV期”？</h3>
+    <p><strong>目前不能按IV期理解。</strong> IV期的核心是已经明确远处转移，即M1。现在看到的是区域淋巴结转移，这属于III期治疗逻辑，不等同于肝、肺、腹膜等远处转移。</p>
+    <p>严谨表述应为：病理为pT1N1bMx；如果临床综合评估没有远处转移，则通常按 <strong>pT1N1b cM0，III期，更接近IIIA期</strong> 管理。这里的cM0应由主管医生确认。</p>
+  </div>
+</section>
+
+<section class="page-break">
+  <h2 id="s2">2. 好消息与需要重视的因素</h2>
+  <div class="grid-2">
+    <div class="card green">
+      <h3>有利因素</h3>
+      <ul class="checklist">
+        <li><strong>T1、侵犯浅：</strong>只到黏膜下层。</li>
+        <li><strong>切缘信息较好：</strong>吻合口近端、远端未见癌；但R0仍需医生正式确认。</li>
+        <li><strong>淋巴结评估较充分：</strong>清扫/检出16枚，超过常用的12枚参考线。</li>
+        <li><strong>低级别肿瘤出芽：</strong>0-4个，属于相对有利信号。</li>
+        <li><strong>未见明确脉管癌栓和神经侵犯：</strong>注意是“未见明确”，不是绝对保证。</li>
+        <li><strong>术前CEA、CA19-9等未升高：</strong>说明当时肿瘤标志物负担不高，但以后复查不能只靠CEA。</li>
+        <li><strong>基础状态尚可：</strong>心电图、心脏彩超、肝肾功能、凝血、血常规整体有利于后续治疗评估。</li>
+      </ul>
+    </div>
+    <div class="card red">
+      <h3>需要重视的因素</h3>
+      <ul class="checklist">
+        <li><strong>3/16枚淋巴结转移：</strong>这是治疗决策的核心风险点。</li>
+        <li><strong>进入III期治疗逻辑：</strong>即使原发灶侵犯浅，只要区域淋巴结阳性，就通常需要辅助治疗。</li>
+        <li><strong>复发风险需通过辅助化疗降低：</strong>目的不是说明“已经很晚”，而是清除可能看不见的微小残留风险。</li>
+        <li><strong>Ki67约90%：</strong>提示增殖活跃，但不能单独决定预后，也不能单独决定疗程长短。</li>
+        <li><strong>M分期还要综合确认：</strong>CT倾向良性的小结节仍需要随访对照。</li>
+      </ul>
+    </div>
+  </div>
+  <div class="callout"><strong>正确理解辅助化疗：</strong>手术负责把能看到、能切除的病灶去掉；辅助化疗负责降低“可能已经跑到显微镜/影像看不见层面”的复发风险。它不是“病情一定很严重”的同义词。</div>
+</section>
+
+<section>
+  <h2 id="s3">3. “四次化疗”重点分析</h2>
+  <div class="card blue">
+    <h3>如果“四次”指CapeOX/CAPOX/XELOX</h3>
+    <p>CapeOX/CAPOX/XELOX通常指：<strong>奥沙利铂静脉输液 + 卡培他滨口服</strong>。常见安排为每3周1周期。4个周期就是12周，约等于3个月。</p>
+    <div class="timeline">
+      <div class="t-step"><div class="num">Cycle 1</div><div class="main">第1-3周</div><div class="sub">输液 + 口服药安排由医生开具</div></div>
+      <div class="t-step"><div class="num">Cycle 2</div><div class="main">第4-6周</div><div class="sub">复查血象、肝肾功能后进入下一周期</div></div>
+      <div class="t-step"><div class="num">Cycle 3</div><div class="main">第7-9周</div><div class="sub">重点监测腹泻、手足反应、神经毒性</div></div>
+      <div class="t-step"><div class="num">Cycle 4</div><div class="main">第10-12周</div><div class="sub">完成约3个月疗程后进入复查计划</div></div>
+    </div>
+    <p class="small">注意：卡培他滨具体剂量、每天次数、吃几天停几天，必须以医院处方为准，本文不提供剂量。</p>
+  </div>
+  <div class="card green">
+    <h3>为什么3个月CapeOX是合理方向</h3>
+    <p>中国《结直肠癌诊疗规范（2023版）》写明：III期结直肠癌推荐辅助化疗，方案包括CapeOx、FOLFOX或单药氟尿嘧啶类；若为低危患者，即T1-3N1，也可考虑3个月CapeOx辅助化疗。</p>
+    <p>NCI对IDEA研究的总结也显示，在低危III期结肠癌，即T1-3、N1人群中，3个月治疗与6个月治疗的无病生存差异很小；同时3个月可明显降低奥沙利铂相关神经毒性。ASCO 2019指南更新也允许低危III期患者在充分讨论疗效和毒性后选择3个月含奥沙利铂辅助治疗。</p>
+  </div>
+  <div class="card amber">
+    <h3>如果是FOLFOX，“四次”就要追问</h3>
+    <p>FOLFOX通常是每2周1周期。如果只做4周期，约8周，并不等同于3个月。3个月FOLFOX常见约6周期。因此听到“四次”时，必须问清楚：是4个CapeOX周期，还是4次输液，还是先做4次后评估。</p>
+  </div>
+  <table class="fact-table compact-table">
+    <tr><th>必须确认的问题</th><th>家属听到医生回答后要记录什么</th></tr>
+    <tr><td>方案名</td><td>CapeOX/CAPOX/XELOX？FOLFOX？还是其他？</td></tr>
+    <tr><td>药物组成</td><td>是否为奥沙利铂 + 卡培他滨？是否还有其他药？</td></tr>
+    <tr><td>周期</td><td>每3周还是每2周？一共几个周期？预计起止日期？</td></tr>
+    <tr><td>口服药</td><td>卡培他滨每日几次、饭后多久吃、吃几天停几天、漏服怎么办。</td></tr>
+    <tr><td>静脉通路</td><td>外周静脉、PICC、输液港是否需要？CAPOX多可外周评估，FOLFOX更常涉及持续输注和中心静脉通路。</td></tr>
+    <tr><td>延期/减量标准</td><td>血常规、肝肾功能、腹泻、手足综合征、神经毒性到什么程度需要调整。</td></tr>
+  </table>
+</section>
+
+<section class="page-break">
+  <h2 id="s4">4. MMR/MSI、BRAF、HER2、Ki67</h2>
+  <div class="grid-2">
+    <div class="card cyan">
+      <h3>MMR四项全阳性</h3>
+      <p>MLH1、PMS2、MSH2、MSH6全阳性，通常提示错配修复蛋白表达保留，倾向 <strong>pMMR/MSS</strong>。这不是“更坏”的简单标签，而是说明这类肿瘤通常不属于典型dMMR/MSI-H。</p>
+      <p>对当前治疗的含义：术后辅助治疗仍主要按III期结肠癌常规进行；不能因为MMR全阳性就不化疗。免疫治疗更多用于dMMR/MSI-H，尤其局部晚期或转移性场景。</p>
+    </div>
+    <div class="card blue">
+      <h3>BRAF阴性、HER2 0</h3>
+      <p><strong>BRAF阴性：</strong>若是BRAF V600E免疫组化阴性，说明没有看到相应表达信号，但不等同于完整BRAF全基因检测。</p>
+      <p><strong>HER2 0：</strong>说明没有HER2蛋白过表达。目前辅助化疗阶段，一般不因为HER2 0而改变CapeOX/FOLFOX这类方案。</p>
+    </div>
+  </div>
+  <div class="card amber">
+    <h3>是否需要KRAS/NRAS/BRAF基因检测？</h3>
+    <p>如果当前只是做III期术后辅助CapeOX，KRAS/NRAS/BRAF通常不是决定是否使用CapeOX的核心因素。若未来出现复发、转移，或医生希望建立完整分子档案，则应检测KRAS、NRAS、BRAF、MMR/MSI，必要时加HER2、NTRK等。</p>
+  </div>
+  <div class="card red">
+    <h3>Ki67约90%怎么理解</h3>
+    <p>Ki67高说明肿瘤细胞增殖活跃，但在结直肠癌中，<strong>不能单凭Ki67高就断定预后很差，也不能单凭它决定疗程长短或强度。</strong> 本例真正决定治疗框架的，是TNM分期、淋巴结阳性数、切缘、脉管/神经侵犯、患者体能和器官功能等综合因素。</p>
+  </div>
+</section>
+
+<section>
+  <h2 id="s5">5. 术后复查和随访方向</h2>
+  <div class="card blue">
+    <h3>III期结肠癌术后随访主线</h3>
+    <p>中国规范推荐结直肠癌治疗后定期规律随访。常见方向如下，实际以医院方案为准。</p>
+  </div>
+  <table class="fact-table">
+    <tr><th style="width:28%">项目</th><th>常见建议</th><th>本例注意点</th></tr>
+    <tr><td>病史体检 + CEA/CA19-9</td><td>前2年每3个月1次；之后每6个月1次至5年；5年后每年1次。</td><td>术前CEA正常，所以复查不能只依赖CEA，还要结合影像和肠镜。</td></tr>
+    <tr><td>胸腹盆CT或MRI</td><td>前2年可每半年1次；之后每年1次至5年。医生会根据风险调整。</td><td>肝结节、肺小结节需要作为随访对照重点。</td></tr>
+    <tr><td>肠镜</td><td>术后1年内复查；若无息肉，3年内复查；之后每5年1次。</td><td>如术前未完成高质量全结肠检查，建议术后3-6个月补做。</td></tr>
+    <tr><td>PET-CT</td><td>不作为常规随访。</td><td>只有疑似复发/转移但常规检查不清楚时，医生才会考虑。</td></tr>
+  </table>
+  <div class="grid-2">
+    <div class="card amber">
+      <h3>肠镜准备评分要确认</h3>
+      <p>你提供的摘要写波士顿评分3分。需要问医生：这是总分3分，还是每段3分？若总分3分，通常提示准备较差，即使进镜到回盲部，也要确认是否已充分观察全结肠。</p>
+    </div>
+    <div class="card cyan">
+      <h3>非主线问题如何随访</h3>
+      <p>肝血管瘤样结节、肺小结节、马蹄肾/复杂肾囊肿、子宫肌瘤、胆囊小结石，不应喧宾夺主，但要按专科和随访影像对照处理。</p>
+    </div>
+  </div>
+</section>
+
+<section class="page-break">
+  <h2 id="s6">6. 化疗期间注意事项</h2>
+  <div class="grid-2">
+    <div class="card blue">
+      <h3>奥沙利铂常见副作用</h3>
+      <ul>
+        <li>手脚麻木、针刺感、感觉迟钝。</li>
+        <li>遇冷刺痛，怕冷，碰冷水或冷饮后不舒服。</li>
+        <li>喉咙发紧、吞咽异样感，常与冷刺激有关。</li>
+        <li>神经毒性可累积，若影响走路、扣扣子、拿筷子，要尽快告知医生。</li>
+      </ul>
+    </div>
+    <div class="card green">
+      <h3>卡培他滨常见副作用</h3>
+      <ul>
+        <li>腹泻、恶心、食欲下降。</li>
+        <li>口腔溃疡。</li>
+        <li>手足综合征：手掌脚底红、肿、痛、脱皮、水疱。</li>
+        <li>可能影响血象、肝肾功能，需要按周期抽血。</li>
+      </ul>
+    </div>
+  </div>
+  <div class="card red">
+    <h3>这些情况要马上联系医院</h3>
+    <div class="two-col">
+      <ul>
+        <li>发热，尤其接近或超过38℃。</li>
+        <li>严重腹泻、血便、黑便。</li>
+        <li>持续呕吐，无法进食或饮水。</li>
+        <li>胸痛、气短、明显心悸。</li>
+        <li>明显手脚麻木，影响走路或拿东西。</li>
+        <li>手足严重红肿疼痛、脱皮或水疱。</li>
+        <li>口腔溃疡严重到不能吃喝。</li>
+        <li>伤口红肿、流脓、裂开。</li>
+      </ul>
+    </div>
+  </div>
+  <div class="card cyan">
+    <h3>实用护理建议</h3>
+    <ul>
+      <li><strong>避冷：</strong>输奥沙利铂后数天避免冷饮、冰箱食物、冷水洗手；拿冷东西戴手套。</li>
+      <li><strong>饮食：</strong>以熟食、干净、易消化、高蛋白为主，少量多餐；避免酒精、辛辣和来路不明的“抗癌偏方”。</li>
+      <li><strong>口腔：</strong>软毛牙刷，饭后漱口；出现溃疡及时问医生，不自行乱用药。</li>
+      <li><strong>手足：</strong>保湿，避免长时间摩擦、热水泡脚、走太久；出现红痛及时报告。</li>
+      <li><strong>活动：</strong>可轻度散步，量力而行；不要硬撑。</li>
+      <li><strong>用药：</strong>卡培他滨不能自行加减量；中药、保健品、止痛药、止泻药都先问医生。</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2 id="s7">7. 家属门诊问题清单：按重要程度排序</h2>
+  <ol class="num-list">
+    <li><span>综合术前CT、术中所见和术后病理，最终是否按 <strong>pT1N1b cM0 / IIIA期结肠癌</strong> 处理？</span></li>
+    <li><span>这次手术是否可以明确为 <strong>R0切除</strong>？除近远端吻合口外，其他切缘/系膜根部是否都没有问题？</span></li>
+    <li><span>医生说的“四次化疗”具体是不是 <strong>CapeOX/CAPOX/XELOX，每3周1周期，共4周期</strong>？</span></li>
+    <li><span>每周期怎么安排：哪天输奥沙利铂，卡培他滨吃几天、停几天，漏服或呕吐后怎么办？</span></li>
+    <li><span>预计术后什么时候开始化疗？如果伤口、血象或肝肾功能不达标，延期标准是什么？</span></li>
+    <li><span>每次化疗前必须查哪些项目？白细胞、中性粒、血小板、肝肾功能到什么程度要延期或减量？</span></li>
+    <li><span>哪些副作用需要立刻回医院？有没有24小时联系电话或日间病房处理流程？</span></li>
+    <li><span>MMR免疫组化已全阳性，是否还需要补做MSI-PCR/NGS？KRAS/NRAS/BRAF现在做还是复发/转移时再做？</span></li>
+    <li><span>肝结节和肺小结节是否需要近期复查？肝脏是否需要增强MRI或超声造影确认？</span></li>
+    <li><span>化疗结束后，CEA/CA19-9、CT、肠镜的具体随访时间表能否写入门诊病历或出院小结？</span></li>
+  </ol>
+</section>
+
+<section class="page-break">
+  <h2 id="s8">8. 目前最重要的5件事</h2>
+  <div class="card green">
+    <ol class="num-list">
+      <li><span><strong>确认综合M分期和R0切除。</strong> 病理写Mx，不能直接改成M0；要由主管医生结合CT、术中所见和术后情况确认。</span></li>
+      <li><span><strong>明确“四次化疗”的具体方案。</strong> 如果是CapeOX/CAPOX/XELOX 4周期，约等于3个月，符合低危III期常规思路；若是FOLFOX则必须重新问清楚。</span></li>
+      <li><span><strong>在身体恢复允许时按时开始辅助化疗。</strong> 这不是因为“已经晚期”，而是为了降低复发风险。</span></li>
+      <li><span><strong>规范监测副作用。</strong> 发热、严重腹泻、持续呕吐、便血黑便、胸痛气短、严重麻木和手足反应，要及时联系医院。</span></li>
+      <li><span><strong>长期规律复查。</strong> CEA/CA19-9、胸腹盆影像、肠镜按计划走；不要凭“Ki67高”或“中分化”单独判断预后，更不要武断预测寿命。</span></li>
+    </ol>
+  </div>
+  <div class="callout"><strong>给家属的安心版本：</strong>本例不是“发现就已经IV期”的典型情形；更准确的担心点是“淋巴结已有转移，所以术后要用辅助化疗降低复发风险”。报告里也有不少有利因素，如T1、切缘未见癌、出芽低级别、未见明确脉管/神经侵犯、基础检查较好。</div>
+</section>
+
+<section>
+  <h2 id="s9">主要依据与参考来源</h2>
+  <div class="card">
+    <h3>一、患者报告依据（已脱敏）</h3>
+    <ul class="source-list">
+      <li>术后病理报告：乙状结肠中分化腺癌；侵犯黏膜下层；肠周淋巴结3/16转移；pT1N1bMx；吻合口近端、远端未见癌；MMR四项全阳性；Ki67约90%；BRAF阴性；HER2 0。</li>
+      <li>术前胸腹盆CT：肝S5/6结节倾向血管瘤；肺小结节倾向增殖灶/钙化灶；未直接报告明确远处转移；另有马蹄肾、肾囊肿、子宫肌瘤可能、胆囊小结石等。</li>
+      <li>术前基础检查：血常规、肝肾功能、电解质、凝血、心肌标志物、肿瘤标志物、感染筛查、心脏彩超、心电图等。</li>
+    </ul>
+  </div>
+  <div class="card">
+    <h3>二、公开权威资料</h3>
+    <ol class="source-list">
+      <li>国家卫生健康委员会. 中国结直肠癌诊疗规范（2023版）. 协和医学杂志, 2023. https://xhyxzz.pumch.cn/cn/article/pdf/preview/10.12290/xhyxzz.2023-0315.pdf</li>
+      <li>National Cancer Institute. Colon Cancer Treatment (PDQ®) - Health Professional Version. Updated 2025-02-12. https://www.cancer.gov/types/colorectal/hp/colon-treatment-pdq</li>
+      <li>Lieu C, et al. Duration of Oxaliplatin-Containing Adjuvant Therapy for Stage III Colon Cancer: ASCO Clinical Practice Guideline. Journal of Oncology Practice, 2019. https://ascopubs.org/doi/10.1200/JOP.19.00094</li>
+      <li>Argilés G, et al. Localised colon cancer: ESMO Clinical Practice Guidelines for diagnosis, treatment and follow-up. Annals of Oncology, 2020. https://www.annalsofoncology.org/article/S0923-7534(20)39932-4/fulltext</li>
+      <li>U.S. FDA. Oxaliplatin Injection Prescribing Information, 2024. https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/022160s016lbl.pdf</li>
+      <li>MedlinePlus. Capecitabine Drug Information. Updated 2026-03-15. https://medlineplus.gov/druginfo/meds/a699003.html</li>
+    </ol>
+  </div>
+</section>
+
+<a class="top-btn" href="#top">↑ 顶部</a>
+</body>
+</html>
