@@ -68,21 +68,29 @@ section{
   padding:0 max(1rem, env(safe-area-inset-left)) 0 max(1rem, env(safe-area-inset-right));
 }
 section + section{margin-top:.2rem}
-.cover{padding-top:1.15rem;padding-bottom:.4rem;min-height:auto;display:block}
+.cover{position:relative;isolation:isolate;padding-top:1.15rem;padding-bottom:.55rem;min-height:auto;display:block}
+.cover::before{
+  content:"";position:absolute;z-index:-1;left:50%;top:0;transform:translateX(-50%);
+  width:100vw;height:calc(100% + 2.25rem);pointer-events:none;
+  background:
+    radial-gradient(circle at 82% 4%, rgba(15,159,156,.18), transparent 18rem),
+    radial-gradient(circle at 12% 10%, rgba(37,99,235,.10), transparent 20rem),
+    linear-gradient(180deg, rgba(236,254,255,.72) 0%, rgba(246,250,251,.32) 68%, rgba(246,250,251,0) 100%);
+}
 .cover-card{
   position:relative;overflow:hidden;
   padding:1.25rem 1.05rem 1.15rem;
   border-radius:30px;
   background:
-    radial-gradient(circle at top right, rgba(15,159,156,.22), transparent 13rem),
-    linear-gradient(135deg, rgba(255,255,255,.96), rgba(239,246,255,.92) 52%, rgba(236,254,255,.94));
-  border:1px solid rgba(219,234,254,.95);
-  box-shadow:var(--shadow);
-  backdrop-filter:blur(14px);
+    radial-gradient(circle at top right, rgba(15,159,156,.14), transparent 14rem),
+    linear-gradient(135deg, rgba(255,255,255,.48), rgba(239,246,255,.30) 54%, rgba(236,254,255,.18));
+  border:1px solid rgba(255,255,255,.30);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.58);
+  backdrop-filter:blur(14px) saturate(1.04);
 }
 .cover-card::after{
-  content:"";position:absolute;right:-3.5rem;top:-3.5rem;width:9rem;height:9rem;border-radius:50%;
-  background:rgba(15,159,156,.12);filter:blur(1px)
+  content:"";position:absolute;right:-5rem;top:-5rem;width:13rem;height:13rem;border-radius:50%;
+  background:radial-gradient(circle, rgba(15,159,156,.13), rgba(15,159,156,0) 68%);filter:blur(3px)
 }
 .kicker{font-size:.78rem;color:var(--brand-deep);font-weight:850;letter-spacing:.14em;text-transform:uppercase;margin-bottom:.85rem}
 .subtitle{font-size:1.03rem;color:#475467;line-height:1.75;margin-top:.15rem;max-width:100%}
